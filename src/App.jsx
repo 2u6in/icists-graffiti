@@ -1,5 +1,4 @@
 import { useEffect, useState } from 'react';
-import StatusBar from './components/StatusBar';
 import TabBar from './components/TabBar';
 import HomeTab from './screens/HomeTab';
 import StoreTab from './screens/StoreTab';
@@ -51,7 +50,6 @@ export default function App() {
 
           {!flow && (
             <div style={{ position: 'absolute', inset: 0, display: 'flex', flexDirection: 'column', background: '#F3F0E9' }}>
-              <StatusBar />
 
               <main style={{ flex: 1, overflow: 'auto', padding: '8px 18px 12px' }}>
                 {/* Keying on the tab replays the staggered card entrance. */}
